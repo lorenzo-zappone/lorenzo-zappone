@@ -2,7 +2,7 @@
 
 **Data Engineer & Full-Stack Developer based in Brazil**
 
-I build data platforms and web products. At DevIQ, I'm building a unified data model on Databricks, using change data capture and Lakeflow to support near-real-time analytics and Lakebase to serve curated data to applications.
+I build data platforms and web products. I'm building a unified data model on Databricks, using change data capture and Lakeflow to support near-real-time analytics and Lakebase to serve curated data to applications.
 
 ## Data engineering
 
