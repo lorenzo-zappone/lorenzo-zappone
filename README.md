@@ -1,39 +1,19 @@
 # Lorenzo Zappone
 
-## 👨‍💻 Data Engineer | Data Analyst 
+**Data Engineer & Full-Stack Developer based in Brazil**
 
-🌎 Based in Brazil
+I build data platforms and web products. At DevIQ, I'm building a unified data model on Databricks, using change data capture and Lakeflow to support near-real-time analytics and Lakebase to serve curated data to applications.
 
-### 🚀 About Me
+## Data engineering
 
-- Data Engineer specializing in end-to-end analytics solutions.
-- Expert in extracting insights from diverse data sources, building data pipelines, and crafting interactive dashboards.
-- Focused on driving strategic decision-making through data-driven consulting across various industries.
+- Built a metadata-driven framework that automated 100+ data pipelines and cut manual coding effort by 70%.
+- Optimized a critical pipeline with DuckDB, saving 160 hours of processing time per month.
 
-### 🎯 Driven by business impact, not tech hype.
+I work with Python, SQL, PySpark, Databricks, Microsoft Fabric, AWS, and Azure.
 
-### 🛠️ Tech Stack
+## Projects
 
-- **Main Stack:** Airflow, Airbyte, Databricks, MS Fabric
-- **Languages:** Python, SQL, Spark
-- **Databases & Data Lake:** PostgreSQL, BigQuery, S3, Delta
-- **Data Visualization:** Metabase, Power BI
+- **[Ânima Boutique](https://anima.boutique/)** — An online storefront I built for an artisanal home fragrance brand, with a product catalog and shopping cart. Built with Next.js, TypeScript, and PostgreSQL.
+- **[Alerium](https://alerium.dev/)** — A crypto strategy backtesting platform I founded and built with a FastAPI backend, a TypeScript frontend, and simulations that run on AWS Lambda.
 
-### 🎓 Education
-
-- Bachelor's degree in Production and Systems Engineering
-  Universidade do Estado de Santa Catarina
-
-### 🌐 Languages
-
-- Portuguese (Native)
-- Italian (Native)
-- English (Full Professional)
-
-### 📫 How to reach me
-
-- Email: zappone500@gmail.com
-- LinkedIn: [Lorenzo Zappone](https://www.linkedin.com/in/lorenzo-zappone-728887215)
-
-
-💡 Always eager to learn and tackle new challenges in the world of data!
+[LinkedIn](https://www.linkedin.com/in/lorenzo-zappone) · [Email](mailto:zappone500@gmail.com)
